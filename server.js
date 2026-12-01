@@ -1538,6 +1538,7 @@ function serveStatic(req, res, pathname) {
   let file = pathname;
   if (file === '/') file = '/index.html';
   else if (file === '/privacidad' || file === '/privacidad/') file = '/privacidad.html';
+  else if (file === '/condiciones' || file === '/condiciones/') file = '/condiciones.html';
   else if (/^\/e(\/[\w-]+)?\/?$/.test(file)) file = '/e.html';
   const full = path.normalize(path.join(PUBLIC_DIR, file));
   if (!full.startsWith(PUBLIC_DIR + path.sep)) return send(res, 403, 'Prohibido');

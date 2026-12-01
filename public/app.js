@@ -78,7 +78,7 @@
       field('Correo electrónico', { id: 'email', name: 'email', type: 'email', autocomplete: 'email', required: true }),
       field('Contraseña', { id: 'password', name: 'password', type: 'password', autocomplete: 'new-password', minlength: 8, required: true }, 'Mínimo 8 caracteres.'),
       el('label', { class: 'check' }, el('input', { type: 'checkbox', name: 'accept', value: '1' }),
-        el('span', {}, 'He leído y acepto la ', el('a', { href: '/privacidad', target: '_blank' }, 'política de privacidad'), '.')),
+        el('span', {}, 'Acepto las ', el('a', { href: '/condiciones', target: '_blank' }, 'condiciones del servicio'), ' y la ', el('a', { href: '/privacidad', target: '_blank' }, 'política de privacidad'), '.')),
     ] : [
       field('Correo electrónico', { id: 'email', name: 'email', type: 'email', autocomplete: 'username', required: true }),
       field('Contraseña', { id: 'password', name: 'password', type: 'password', autocomplete: 'current-password', required: true }),
@@ -127,7 +127,7 @@
       field('Nombre de tu negocio o equipo', { id: 'team_name', name: 'team_name', type: 'text', maxlength: 80, required: true, placeholder: 'Ej.: Tienda Centro, Urgencias planta 2' }),
       field('Tu nombre', { id: 'name', name: 'name', type: 'text', autocomplete: 'name', maxlength: 80, required: true, value: pending.name || '' }),
       el('label', { class: 'check' }, el('input', { type: 'checkbox', name: 'accept', value: '1' }),
-        el('span', {}, 'He leído y acepto la ', el('a', { href: '/privacidad', target: '_blank' }, 'política de privacidad'), '.')),
+        el('span', {}, 'Acepto las ', el('a', { href: '/condiciones', target: '_blank' }, 'condiciones del servicio'), ' y la ', el('a', { href: '/privacidad', target: '_blank' }, 'política de privacidad'), '.')),
       btn);
     form.addEventListener('submit', async (ev) => {
       ev.preventDefault();
@@ -872,7 +872,8 @@
         el('h2', {}, 'Sesión'),
         el('div', { class: 'row' },
           el('button', { type: 'button', class: 'btn-secondary', onclick: logout }, 'Cerrar sesión'),
-          el('a', { class: 'btn btn-ghost', href: '/privacidad', target: '_blank' }, 'Política de privacidad'))),
+          el('a', { class: 'btn btn-ghost', href: '/privacidad', target: '_blank' }, 'Política de privacidad'),
+          el('a', { class: 'btn btn-ghost', href: '/condiciones', target: '_blank' }, 'Condiciones'))),
       dangerCard(),
     ].filter(Boolean));
   }

@@ -367,3 +367,7 @@ button.pw-toggle:hover { color: var(--text); background: var(--surface-2); }
 .btn-google:hover { background: #f7f8f8; }
 .or-divider { display: flex; align-items: center; gap: 10px; color: var(--muted); font-size: .85rem; margin: 16px 0; }
 .or-divider::before, .or-divider::after { content: ''; flex: 1; border-top: 1px solid var(--border); }
+
+/* Enlaces legales al pie (visibles también sin JavaScript) */
+.site-footer { text-align: center; font-size: .85rem; color: var(--muted, #64748b); padding: 18px 12px 28px; }
+.site-footer a { color: inherit; }

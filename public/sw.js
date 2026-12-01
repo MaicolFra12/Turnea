@@ -1,6 +1,6 @@
 // Service worker: guarda la interfaz para que abra rápido; los datos siempre van a la red.
-const CACHE = 'turnea-v2';
-const SHELL = ['/', '/index.html', '/e.html', '/privacidad.html', '/styles.css', '/common.js', '/app.js', '/image.js', '/employee.js',
+const CACHE = 'turnea-v3';
+const SHELL = ['/', '/index.html', '/e.html', '/privacidad.html', '/condiciones.html', '/styles.css', '/common.js', '/app.js', '/image.js', '/employee.js',
   '/manifest.webmanifest', '/empleado.webmanifest', '/icons/icon-192.png', '/icons/icon-512.png'];
 
 self.addEventListener('install', (e) => {
