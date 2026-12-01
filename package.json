@@ -1,0 +1,17 @@
+{
+  "name": "turnea",
+  "version": "0.1.0",
+  "description": "Turnea: disponibilidad, ausencias y cuadrante de turnos para equipos (tiendas, hospitales, empresas)",
+  "main": "server.js",
+  "private": true,
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "start": "node --env-file-if-exists=.env server.js",
+    "dev": "node --env-file-if-exists=.env --watch server.js",
+    "icons": "node scripts/make-icons.js",
+    "copia": "node scripts/copia-seguridad.js",
+    "test": "node --test tests/*.test.js"
+  }
+}
